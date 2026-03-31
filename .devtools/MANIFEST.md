@@ -16,9 +16,9 @@ This document declares the current state and organization of OnePieceMarket AR.
 OnePieceMarketplace/
 │
 ├── 🎨 FRONTEND CODE (Edit freely)
-│   ├── app/                     ← Pages + layout
-│   ├── components/              ← React components
-│   └── lib/                     ← Server logic
+│   ├── src/app/                 ← Pages + layout
+│   ├── src/components/          ← React components
+│   └── src/lib/                 ← Server logic
 │
 ├── ⚙️ CONFIGURATION (Be careful)
 │   ├── package.json
@@ -80,11 +80,11 @@ Unless fixing bugs:
 ## 🟢 Green Light Files (Edit Anytime)
 
 Add features here:
-- ✅ `app/` (new pages)
-- ✅ `components/` (new components)
-- ✅ `lib/actions.ts` (new server actions)
-- ✅ `lib/types.ts` (new types)
-- ✅ `lib/utils.ts` (new utilities)
+- ✅ `src/app/` (new pages)
+- ✅ `src/components/` (new components)
+- ✅ `src/lib/actions.ts` (new server actions)
+- ✅ `src/lib/types.ts` (new types)
+- ✅ `src/lib/utils.ts` (new utilities)
 
 ---
 
@@ -153,9 +153,9 @@ Feature branch → Push to GitHub → Vercel auto-builds & deploys
 ```
 Stable:           Changing:
 ─────────         ──────────
-config ✅         app/       ← Pages
-scripts           components ← UI
-types             lib/       ← Logic
+config ✅         src/app/       ← Pages
+scripts           src/components ← UI
+src/types          src/lib/       ← Logic
 
 Why?
 - Config rarely changes
@@ -265,7 +265,7 @@ Before pushing to main:
 **Day 2**:
 1. `.devtools/ARCHITECTURE.md`
 2. `projectInfo/V1_FEATURES.md`
-3. Browse code in `lib/actions.ts`
+3. Browse code in `src/lib/actions.ts`
 
 **Day 3+**:
 1. `.devtools/SKILLS.md` (while coding)
