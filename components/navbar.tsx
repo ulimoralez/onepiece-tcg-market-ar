@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { createClient } from '@/lib/supabase-client'
-import { LogOut, LogIn, Home, LayoutDashboard } from 'lucide-react'
+import { LogOut, LogIn, Home, LayoutDashboard, User } from 'lucide-react'
 
 export function Navbar() {
   const [session, setSession] = useState<any>(null)
@@ -60,6 +60,20 @@ export function Navbar() {
                 {session ? (
                   <>
                     <Link
+                      href="/"
+                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
+                    >
+                      <Home className="w-4 h-4" />
+                      <span className="hidden sm:inline">Inicio</span>
+                    </Link>
+                    <Link
+                      href="/profile"
+                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
+                    >
+                      <User className="w-4 h-4" />
+                      <span className="hidden sm:inline">Mi Perfil</span>
+                    </Link>
+                    <Link
                       href="/dashboard"
                       className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
                     >
@@ -75,13 +89,22 @@ export function Navbar() {
                     </button>
                   </>
                 ) : (
-                  <Link
-                    href="/auth/login"
-                    className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
-                  >
-                    <LogIn className="w-4 h-4" />
-                    <span className="hidden sm:inline">Ingresar</span>
-                  </Link>
+                  <>
+                    <Link
+                      href="/"
+                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
+                    >
+                      <Home className="w-4 h-4" />
+                      <span className="hidden sm:inline">Inicio</span>
+                    </Link>
+                    <Link
+                      href="/auth/login"
+                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
+                    >
+                      <LogIn className="w-4 h-4" />
+                      <span className="hidden sm:inline">Ingresar</span>
+                    </Link>
+                  </>
                 )}
               </>
             )}

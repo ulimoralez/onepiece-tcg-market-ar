@@ -34,3 +34,29 @@ export const CARD_CONDITIONS: Record<ConditionType, string> = {
   'moderately-played': 'Moderately Played',
   'heavily-played': 'Heavily Played',
 }
+
+export interface UserProfile {
+  id: string
+  user_id: string
+  username: string
+  display_name: string
+  bio: string
+  location: string
+  profile_image_url: string
+  likes_count: number
+  created_at: string
+  updated_at: string
+}
+
+export interface UserLike {
+  id: string
+  liker_user_id: string
+  liked_user_id: string
+  created_at: string
+}
+
+export interface UpdateProfileInput {
+  display_name?: string
+  bio?: string
+  location?: string
+}
