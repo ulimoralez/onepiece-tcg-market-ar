@@ -5,8 +5,9 @@ import { Heart, MapPin, ArrowLeft } from 'lucide-react'
 import { LikeButton } from '@/components/like-button'
 import { UserLikersModal } from '@/components/user-likers-modal'
 
-export default async function UserProfilePage({ params }: { params: { username: string } }) {
-  const [profile, session] = await Promise.all([getUserProfile(params.username), getSession()])
+export default async function UserProfilePage({ params }: { params: Promise<{ username: string }> }) {
+  const { username } = await params
+  const [profile, session] = await Promise.all([getUserProfile(username), getSession()])
 
   if (!profile) {
     return (
