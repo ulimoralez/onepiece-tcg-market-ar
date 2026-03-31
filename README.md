@@ -37,9 +37,9 @@ npm run dev
 ## 📁 Structure
 
 ```
-app/          → Pages
-components/   → React components
-lib/          → Server logic
+src/app/       → Pages
+src/components/ → React components
+src/lib/       → Server logic
 .devtools/    → Dev configuration
 projectInfo/  → Setup docs
 ```
