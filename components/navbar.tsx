@@ -60,13 +60,6 @@ export function Navbar() {
                 {session ? (
                   <>
                     <Link
-                      href="/"
-                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
-                    >
-                      <Home className="w-4 h-4" />
-                      <span className="hidden sm:inline">Inicio</span>
-                    </Link>
-                    <Link
                       href="/profile"
                       className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
                     >
@@ -90,13 +83,6 @@ export function Navbar() {
                   </>
                 ) : (
                   <>
-                    <Link
-                      href="/"
-                      className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
-                    >
-                      <Home className="w-4 h-4" />
-                      <span className="hidden sm:inline">Inicio</span>
-                    </Link>
                     <Link
                       href="/auth/login"
                       className="flex items-center gap-2 hover:text-onepiece-gold transition-colors"
