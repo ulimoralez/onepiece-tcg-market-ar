@@ -3,7 +3,6 @@ import { getSession } from '@/lib/supabase-server'
 import Link from 'next/link'
 import { Heart, MapPin, ArrowLeft } from 'lucide-react'
 import { LikeButton } from '@/components/like-button'
-import { UserLikersModal } from '@/components/user-likers-modal'
 
 export default async function UserProfilePage({ params }: { params: Promise<{ username: string }> }) {
   const { username } = await params
